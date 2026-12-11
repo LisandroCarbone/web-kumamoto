@@ -1,0 +1,322 @@
+/* =========================================
+   KUMAMOTO HONDA — Home Page Styles
+   ========================================= */
+
+/* ===== STATS BAR ===== */
+.stats-bar {
+  background: var(--bg-surface);
+  padding: var(--space-2xl) 0;
+  border-top: 1px solid var(--border-subtle);
+  border-bottom: 1px solid var(--border-subtle);
+}
+.stats-bar__grid {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  gap: var(--space-xl);
+}
+.stats-bar__item { text-align: center; flex: 1; }
+.stats-bar__number {
+  font-family: var(--font-display);
+  font-size: var(--text-4xl);
+  color: var(--honda-red);
+  letter-spacing: 0.03em;
+  line-height: 1;
+}
+.stats-bar__label { font-size: var(--text-sm); color: var(--text-secondary); margin-top: var(--space-xs); }
+.stats-bar__divider { width: 1px; height: 48px; background: var(--border-subtle); flex-shrink: 0; }
+
+/* ===== CATEGORIES ===== */
+.categories-section { background: var(--bg-surface); }
+.categories-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-lg);
+  margin-top: var(--space-2xl);
+}
+
+/* ===== FEATURED MOTOS ===== */
+.featured-section { background: var(--bg-base); }
+.featured-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-xl);
+  margin-top: var(--space-2xl);
+}
+
+/* ===== FINANCING BANNER ===== */
+.financing-banner {
+  position: relative;
+  padding: var(--space-5xl) 0;
+  overflow: hidden;
+  background: #0D0000;
+}
+.financing-banner__bg {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse 60% 80% at 30% 50%, rgba(204,0,0,0.18) 0%, transparent 70%),
+              linear-gradient(135deg, #0D0000 0%, #0A0A0A 100%);
+}
+.financing-banner__bg::after {
+  content: '';
+  position: absolute;
+  top: -50%; right: -10%;
+  width: 500px; height: 500px;
+  border-radius: 50%;
+  border: 1px solid rgba(204,0,0,0.1);
+  animation: rotate-slow 30s linear infinite;
+}
+.financing-banner__bg::before {
+  content: '';
+  position: absolute;
+  top: -30%; right: 5%;
+  width: 300px; height: 300px;
+  border-radius: 50%;
+  border: 1px solid rgba(204,0,0,0.07);
+  animation: rotate-slow 20s linear infinite reverse;
+}
+@keyframes rotate-slow { to { transform: rotate(360deg); } }
+.financing-banner__content {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-4xl);
+  align-items: center;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 var(--space-xl);
+}
+.financing-banner__title {
+  font-family: var(--font-display);
+  font-size: var(--text-7xl);
+  letter-spacing: 0.03em;
+  line-height: 0.9;
+  margin: var(--space-md) 0 var(--space-lg);
+  color: var(--text-primary);
+}
+.financing-banner__title span { color: var(--honda-red); }
+.financing-banner__desc { font-size: var(--text-lg); color: var(--text-secondary); line-height: 1.6; max-width: 420px; }
+.financing-banner__pills { display: flex; flex-wrap: wrap; gap: var(--space-sm); margin-top: var(--space-lg); }
+.pill {
+  padding: 6px 14px;
+  border-radius: var(--radius-full);
+  border: 1px solid var(--border-accent);
+  background: var(--honda-red-mist);
+  color: var(--text-primary);
+  font-size: var(--text-sm);
+  font-weight: var(--font-medium);
+}
+
+/* Mini Calculator */
+.financing-calculator-mini {
+  background: rgba(255,255,255,0.04);
+  border: 1px solid var(--border-card);
+  border-radius: var(--radius-2xl);
+  padding: var(--space-2xl);
+  backdrop-filter: blur(12px);
+}
+.mini-calc__title {
+  font-family: var(--font-display);
+  font-size: var(--text-2xl);
+  letter-spacing: 0.05em;
+  margin-bottom: var(--space-xl);
+  color: var(--text-primary);
+}
+.mini-calc__field { margin-bottom: var(--space-md); }
+.mini-calc__field label {
+  display: block;
+  font-size: var(--text-xs);
+  font-weight: var(--font-semibold);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-bottom: var(--space-xs);
+}
+.mini-calc__field select {
+  width: 100%;
+  padding: 12px var(--space-md);
+  background: var(--bg-card);
+  border: 1px solid var(--border-card);
+  border-radius: var(--radius-md);
+  color: var(--text-primary);
+  font-size: var(--text-sm);
+  cursor: pointer;
+  outline: none;
+  transition: border-color var(--transition-fast);
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23666' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  padding-right: 36px;
+}
+.mini-calc__field select:focus { border-color: var(--honda-red); }
+.mini-calc__result {
+  background: var(--bg-base);
+  border: 1px solid var(--border-accent);
+  border-radius: var(--radius-lg);
+  padding: var(--space-lg);
+  text-align: center;
+  margin: var(--space-lg) 0;
+}
+.mini-calc__result-label { font-size: var(--text-xs); color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.1em; }
+.mini-calc__result-value {
+  font-family: var(--font-display);
+  font-size: var(--text-4xl);
+  color: var(--honda-red);
+  letter-spacing: 0.02em;
+  margin: var(--space-xs) 0;
+}
+.mini-calc__result-note { font-size: var(--text-xs); color: var(--text-muted); }
+
+/* ===== WHY SECTION ===== */
+.why-section { background: var(--bg-surface); }
+.why-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-lg);
+  margin-top: var(--space-2xl);
+}
+
+/* ===== NEW BANNER ===== */
+.new-banner {
+  background: #080808;
+  padding: var(--space-5xl) 0;
+  border-top: 1px solid var(--border-subtle);
+  border-bottom: 1px solid var(--border-subtle);
+  overflow: hidden;
+}
+.new-banner__inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 var(--space-xl);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-4xl);
+  align-items: center;
+}
+.new-banner__title {
+  font-family: var(--font-display);
+  font-size: var(--text-7xl);
+  letter-spacing: 0.02em;
+  line-height: 0.9;
+  margin: var(--space-md) 0;
+  color: var(--text-primary);
+}
+.new-banner__subtitle {
+  font-size: var(--text-xl);
+  color: var(--honda-red);
+  font-weight: var(--font-semibold);
+  margin-bottom: var(--space-md);
+}
+.new-banner__desc {
+  font-size: var(--text-base);
+  color: var(--text-secondary);
+  line-height: 1.7;
+  margin-bottom: var(--space-xl);
+}
+.new-banner__specs {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-md);
+  margin-bottom: var(--space-xl);
+  padding: var(--space-lg);
+  background: var(--bg-glass);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+}
+.new-banner__spec {
+  text-align: center;
+}
+.new-banner__spec span {
+  display: block;
+  font-family: var(--font-display);
+  font-size: var(--text-2xl);
+  color: var(--honda-red);
+}
+.new-banner__spec small {
+  font-size: var(--text-xs);
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+.new-banner__image {
+  position: relative;
+  border-radius: var(--radius-2xl);
+  overflow: hidden;
+  aspect-ratio: 4/3;
+}
+.new-banner__image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.new-banner__glow {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 50% 80%, rgba(204,0,0,0.2) 0%, transparent 60%);
+  pointer-events: none;
+}
+
+/* ===== CONTACT QUICK ===== */
+.contact-quick { background: var(--bg-base); }
+.contact-quick__inner {
+  background: var(--bg-glass);
+  border: 1px solid var(--border-card);
+  border-radius: var(--radius-2xl);
+  padding: var(--space-3xl);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-4xl);
+  align-items: center;
+  backdrop-filter: blur(8px);
+}
+.contact-quick__title {
+  font-family: var(--font-display);
+  font-size: var(--text-5xl);
+  letter-spacing: 0.02em;
+  line-height: 1;
+  color: var(--text-primary);
+  margin-bottom: var(--space-md);
+}
+.contact-quick__subtitle {
+  font-size: var(--text-base);
+  color: var(--text-secondary);
+  line-height: 1.6;
+  margin-bottom: var(--space-xl);
+}
+.contact-quick__info { display: flex; flex-direction: column; gap: var(--space-md); }
+.contact-info-item { display: flex; align-items: flex-start; gap: var(--space-md); }
+.contact-info-item__icon { font-size: 1.3rem; flex-shrink: 0; }
+.contact-info-item__label { font-size: var(--text-xs); color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.1em; }
+.contact-info-item__value { font-size: var(--text-sm); color: var(--text-primary); font-weight: var(--font-medium); margin-top: 2px; }
+.contact-quick__actions { display: flex; flex-direction: column; gap: var(--space-md); }
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 1200px) {
+  .categories-grid { grid-template-columns: repeat(4, 1fr); }
+  .featured-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 900px) {
+  .stats-bar__grid { flex-wrap: wrap; }
+  .stats-bar__divider { display: none; }
+  .stats-bar__item { flex: 1 1 40%; }
+  .financing-banner__content { grid-template-columns: 1fr; gap: var(--space-2xl); }
+  .new-banner__inner { grid-template-columns: 1fr; }
+  .new-banner__image { display: none; }
+  .contact-quick__inner { grid-template-columns: 1fr; gap: var(--space-2xl); }
+  .why-grid { grid-template-columns: 1fr 1fr; }
+  .new-banner__specs { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 768px) {
+  .categories-grid { grid-template-columns: repeat(2, 1fr); }
+  .featured-grid { grid-template-columns: 1fr; }
+  .why-grid { grid-template-columns: 1fr; }
+  .financing-banner__title { font-size: var(--text-5xl); }
+  .new-banner__title { font-size: var(--text-5xl); }
+  .contact-quick__title { font-size: var(--text-3xl); }
+}
+@media (max-width: 480px) {
+  .categories-grid { grid-template-columns: 1fr 1fr; }
+  .stats-bar__item { flex: 1 1 100%; }
+}

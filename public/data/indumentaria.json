@@ -1,0 +1,80 @@
+[
+  {
+    "id": "campera-honda-racing",
+    "nombre": "Campera Honda Racing Textil",
+    "categoria": "indumentaria",
+    "descripcion": "Campera oficial Honda Racing con protecciones desmontables en hombros, codos y espalda. Resistente al agua y al viento.",
+    "precio": 125000,
+    "imagen": "/assets/motos/placeholder.jpg",
+    "tallas": ["S", "M", "L", "XL", "XXL"],
+    "colores": ["Rojo/Blanco/Azul", "Negro"],
+    "stock": true,
+    "nuevo": true,
+    "destacado": true
+  },
+  {
+    "id": "casco-integral-honda",
+    "nombre": "Casco Integral HRC",
+    "categoria": "casco",
+    "descripcion": "Casco aerodinámico con certificación DOT y ECE. Visor anti-scratch y pinlock ready. Interiores lavables.",
+    "precio": 180000,
+    "imagen": "/assets/motos/placeholder.jpg",
+    "tallas": ["S", "M", "L", "XL"],
+    "colores": ["Blanco/Rojo", "Negro Mate"],
+    "stock": true,
+    "nuevo": false,
+    "destacado": true
+  },
+  {
+    "id": "guantes-cuero-honda",
+    "nombre": "Guantes de Cuero Honda",
+    "categoria": "guantes",
+    "descripcion": "Guantes de cuero genuino con nudillos reforzados de fibra de carbono. Touch screen compatible.",
+    "precio": 45000,
+    "imagen": "/assets/motos/placeholder.jpg",
+    "tallas": ["M", "L", "XL"],
+    "colores": ["Negro", "Marrón"],
+    "stock": true,
+    "nuevo": true,
+    "destacado": false
+  },
+  {
+    "id": "remera-honda-vintage",
+    "nombre": "Remera Algodón Vintage Wing",
+    "categoria": "indumentaria",
+    "descripcion": "Remera 100% algodón peinado con el logo vintage del ala de Honda. Corte clásico.",
+    "precio": 22000,
+    "imagen": "/assets/motos/placeholder.jpg",
+    "tallas": ["S", "M", "L", "XL"],
+    "colores": ["Gris melange", "Rojo", "Blanco"],
+    "stock": true,
+    "nuevo": false,
+    "destacado": false
+  },
+  {
+    "id": "botas-touring",
+    "nombre": "Botas Touring Adventure",
+    "categoria": "calzado",
+    "descripcion": "Botas de viaje impermeables con protección en tobillos y espinillas. Suela antideslizante.",
+    "precio": 210000,
+    "imagen": "/assets/motos/placeholder.jpg",
+    "tallas": ["40", "41", "42", "43", "44"],
+    "colores": ["Negro"],
+    "stock": false,
+    "nuevo": false,
+    "destacado": false
+  },
+  {
+    "id": "mochila-honda",
+    "nombre": "Mochila Honda Daily",
+    "categoria": "accesorios",
+    "descripcion": "Mochila resistente al agua con compartimento porta-notebook y bolsillo frontal organizador.",
+    "precio": 55000,
+    "imagen": "/assets/motos/placeholder.jpg",
+    "tallas": ["Única"],
+    "colores": ["Negro/Rojo"],
+    "stock": true,
+    "nuevo": false,
+    "destacado": true
+  }
+]

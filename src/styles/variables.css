@@ -1,0 +1,109 @@
+/* =========================================
+   KUMAMOTO HONDA — CSS Variables (Design Tokens)
+   ========================================= */
+
+:root {
+  /* === BRAND COLORS === */
+  --honda-red:        #CC0000;
+  --honda-red-light:  #E50000;
+  --honda-red-dark:   #990000;
+  --honda-red-glow:   rgba(204, 0, 0, 0.35);
+  --honda-red-mist:   rgba(204, 0, 0, 0.12);
+
+  /* === DARK PALETTE === */
+  --bg-base:          #0A0A0A;
+  --bg-surface:       #111111;
+  --bg-card:          #181818;
+  --bg-card-hover:    #1E1E1E;
+  --bg-overlay:       rgba(0, 0, 0, 0.75);
+  --bg-glass:         rgba(255, 255, 255, 0.04);
+  --bg-glass-hover:   rgba(255, 255, 255, 0.08);
+
+  /* === TEXT === */
+  --text-primary:     #FFFFFF;
+  --text-secondary:   #B0B0B0;
+  --text-muted:       #666666;
+  --text-accent:      #CC0000;
+
+  /* === BORDER === */
+  --border-subtle:    rgba(255, 255, 255, 0.06);
+  --border-card:      rgba(255, 255, 255, 0.10);
+  --border-accent:    rgba(204, 0, 0, 0.40);
+  --border-focus:     rgba(204, 0, 0, 0.70);
+
+  /* === GRADIENT === */
+  --gradient-hero:    linear-gradient(135deg, #0A0A0A 0%, #1A0000 50%, #0A0A0A 100%);
+  --gradient-red:     linear-gradient(135deg, #CC0000 0%, #990000 100%);
+  --gradient-dark:    linear-gradient(180deg, transparent 0%, #0A0A0A 100%);
+  --gradient-card:    linear-gradient(145deg, #181818 0%, #111111 100%);
+  --gradient-shine:   linear-gradient(105deg, transparent 40%, rgba(255,255,255,0.05) 50%, transparent 60%);
+
+  /* === SPACING === */
+  --space-xs:   0.25rem;
+  --space-sm:   0.5rem;
+  --space-md:   1rem;
+  --space-lg:   1.5rem;
+  --space-xl:   2rem;
+  --space-2xl:  3rem;
+  --space-3xl:  4rem;
+  --space-4xl:  6rem;
+  --space-5xl:  8rem;
+
+  /* === TYPOGRAPHY === */
+  --font-sans:    'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-display: 'Bebas Neue', 'Impact', sans-serif;
+
+  --text-xs:    0.75rem;
+  --text-sm:    0.875rem;
+  --text-base:  1rem;
+  --text-lg:    1.125rem;
+  --text-xl:    1.25rem;
+  --text-2xl:   1.5rem;
+  --text-3xl:   1.875rem;
+  --text-4xl:   2.25rem;
+  --text-5xl:   3rem;
+  --text-6xl:   3.75rem;
+  --text-7xl:   4.5rem;
+  --text-8xl:   6rem;
+
+  --font-light:    300;
+  --font-regular:  400;
+  --font-medium:   500;
+  --font-semibold: 600;
+  --font-bold:     700;
+  --font-black:    900;
+
+  /* === RADIUS === */
+  --radius-sm:    4px;
+  --radius-md:    8px;
+  --radius-lg:    12px;
+  --radius-xl:    16px;
+  --radius-2xl:   24px;
+  --radius-full:  9999px;
+
+  /* === SHADOW === */
+  --shadow-sm:    0 1px 3px rgba(0,0,0,0.5);
+  --shadow-md:    0 4px 16px rgba(0,0,0,0.6);
+  --shadow-lg:    0 8px 32px rgba(0,0,0,0.8);
+  --shadow-xl:    0 16px 48px rgba(0,0,0,0.9);
+  --shadow-red:   0 0 32px rgba(204,0,0,0.25);
+  --shadow-red-lg:0 0 64px rgba(204,0,0,0.40);
+
+  /* === TRANSITIONS === */
+  --transition-fast:   150ms ease;
+  --transition-base:   250ms ease;
+  --transition-slow:   400ms ease;
+  --transition-spring: 350ms cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  /* === Z-INDEX === */
+  --z-base:    1;
+  --z-card:    10;
+  --z-sticky:  100;
+  --z-nav:     200;
+  --z-overlay: 300;
+  --z-modal:   400;
+  --z-toast:   500;
+
+  /* === NAVBAR === */
+  --navbar-height: 72px;
+}

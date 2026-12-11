@@ -1,0 +1,108 @@
+{
+  "concesionaria": {
+    "nombre": "Kumamoto Honda",
+    "slogan": "La pasión que te mueve",
+    "descripcion": "Concesionaria oficial Honda. Venta de motos 0km, repuestos originales y service autorizado.",
+    "direccion": "Av. Bartolomé Mitre 3171, B1872 Avellaneda, Buenos Aires",
+    "telefono": "+54 11 6481-2466",
+    "whatsapp": "541164812466",
+    "email": "info@kumamotohonda.com.ar",
+    "horarios": {
+      "lunesViernes": "Lunes a Viernes 9:00 – 18:00",
+      "sabado": "Sábados 9:00 – 13:00",
+      "domingo": "Cerrado"
+    },
+    "redesSociales": {
+      "instagram": "https://instagram.com/kumamotohonda",
+      "facebook": "https://facebook.com/kumamotohonda",
+      "youtube": "https://youtube.com/@kumamotohonda"
+    },
+    "coordenadas": {
+      "lat": -34.6637,
+      "lng": -58.3658
+    },
+    "garantia": "3 años de garantía oficial Honda",
+    "anioFundacion": 2008
+  },
+  "heroSlides": [
+    {
+      "modeloId": "cb300f-twister",
+      "titulo": "CB300F TWISTER",
+      "subtitulo": "Atrapamiradas en cada curva",
+      "descripcion": "La nueva CB300F redefine el estilo naked. Motor de 300cc de última generación, diseño agresivo y tecnología Honda de vanguardia.",
+      "imagen": "/assets/banners/hero-cb300f.jpg",
+      "eyebrow": "SPORT 300CC",
+      "eyebrowColor": "#CC0000",
+      "ctaPrimario": "Ver modelo",
+      "ctaSecundario": "Ver catálogo",
+      "ctaSecundarioUrl": "/catalogo"
+    },
+    {
+      "modeloId": "xr300l-tornado",
+      "titulo": "XR300L TORNADO",
+      "subtitulo": "Nace una nueva leyenda",
+      "descripcion": "La Tornado regresa renovada con motor DOHC 300cc, más tecnología y el ADN aventurero que la convirtió en un ícono.",
+      "imagen": "/assets/banners/hero-tornado.jpg",
+      "eyebrow": "ADVENTURE TRAIL",
+      "eyebrowColor": "#E8A000",
+      "ctaPrimario": "Ver modelo",
+      "ctaSecundario": "Ver catálogo",
+      "ctaSecundarioUrl": "/catalogo"
+    },
+    {
+      "modeloId": "cb750-hornet",
+      "titulo": "CB750 HORNET",
+      "subtitulo": "Potencia que despierta los sentidos",
+      "descripcion": "El motor de 755cc biocilíndrico de nueva generación. Una naked que emociona en cada conducción.",
+      "imagen": "/assets/banners/hero-hornet.jpg",
+      "eyebrow": "NAKED 750CC",
+      "eyebrowColor": "#FFFFFF",
+      "ctaPrimario": "Ver modelo",
+      "ctaSecundario": "Ver catálogo",
+      "ctaSecundarioUrl": "/catalogo"
+    },
+    {
+      "modeloId": "xl750-transalp",
+      "titulo": "XL750 TRANSALP",
+      "subtitulo": "Sin límites, sin fronteras",
+      "descripcion": "Adventure premium que conquista tanto el asfalto como el barro. Con tecnología Honda de última generación.",
+      "imagen": "/assets/banners/hero-transalp.jpg",
+      "eyebrow": "ADVENTURE 750CC",
+      "eyebrowColor": "#0A3D6B",
+      "ctaPrimario": "Ver modelo",
+      "ctaSecundario": "Ver catálogo",
+      "ctaSecundarioUrl": "/catalogo"
+    }
+  ],
+  "financiacion": {
+    "tasaAnual": 45,
+    "cuotasDisponibles": [12, 18, 24, 36, 48, 60],
+    "anticipo": 30,
+    "texto": "Financiá tu Honda con las mejores condiciones del mercado. Hasta 60 cuotas fijas.",
+    "requisitos": [
+      "DNI vigente",
+      "Recibo de sueldo o constancia de ingresos",
+      "Servicio a nombre del titular",
+      "Sin veraz excluyente"
+    ]
+  },
+  "postventa": {
+    "servicios": [
+      { "nombre": "Service 0km", "descripcion": "Primer mantenimiento gratuito incluido en la compra" },
+      { "nombre": "Service Programado", "descripcion": "Mantenimiento preventivo según plan Honda" },
+      { "nombre": "Repuestos Originales", "descripcion": "Stock permanente de repuestos originales Honda" },
+      { "nombre": "Garantía Oficial", "descripcion": "3 años de garantía oficial Honda en todos los modelos 0km" },
+      { "nombre": "Diagnóstico Electrónico", "descripcion": "Equipo de diagnóstico oficial Honda para todos los modelos" },
+      { "nombre": "Llantas y Neumáticos", "descripcion": "Neumáticos de primeras marcas con montaje y balanceo" }
+    ]
+  },
+  "boutique": {
+    "categorias": [
+      { "id": "indumentaria", "nombre": "Indumentaria", "descripcion": "Ropa casual y técnica oficial", "icono": "👕", "color": "#CC0000" },
+      { "id": "casco", "nombre": "Cascos", "descripcion": "Cascos certificados Honda", "icono": "🪖", "color": "#222222" },
+      { "id": "guantes", "nombre": "Guantes", "descripcion": "Protección para tus manos", "icono": "🧤", "color": "#E8A000" },
+      { "id": "calzado", "nombre": "Calzado", "descripcion": "Botas y zapatillas de viaje", "icono": "👢", "color": "#0A3D6B" },
+      { "id": "accesorios", "nombre": "Accesorios", "descripcion": "Mochilas, gorras y más", "icono": "🎒", "color": "#4A5568" }
+    ]
+  }
+}

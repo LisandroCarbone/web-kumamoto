@@ -1,0 +1,66 @@
+[
+  {
+    "id": "sport",
+    "nombre": "SPORT",
+    "descripcion": "Potencia y adrenalina en cada curva",
+    "icono": "🏍️",
+    "color": "#CC0000",
+    "imagen": "assets/icons/cat-sport.svg"
+  },
+  {
+    "id": "adventure",
+    "nombre": "ADVENTURE",
+    "descripcion": "Sin límites, sin fronteras",
+    "icono": "🗺️",
+    "color": "#E8A000",
+    "imagen": "assets/icons/cat-adventure.svg"
+  },
+  {
+    "id": "business",
+    "nombre": "BUSINESS",
+    "descripcion": "Eficiencia para el trabajo diario",
+    "icono": "💼",
+    "color": "#2196F3",
+    "imagen": "assets/icons/cat-business.svg"
+  },
+  {
+    "id": "scooter",
+    "nombre": "SCOOTER",
+    "descripcion": "Practicidad urbana sin igual",
+    "icono": "🛵",
+    "color": "#9C27B0",
+    "imagen": "assets/icons/cat-scooter.svg"
+  },
+  {
+    "id": "on-off",
+    "nombre": "ON-OFF",
+    "descripcion": "Versátil en cualquier terreno",
+    "icono": "⛰️",
+    "color": "#4CAF50",
+    "imagen": "assets/icons/cat-onoff.svg"
+  },
+  {
+    "id": "off-road",
+    "nombre": "OFF-ROAD",
+    "descripcion": "Domina cada obstáculo",
+    "icono": "🏁",
+    "color": "#FF5722",
+    "imagen": "assets/icons/cat-offroad.svg"
+  },
+  {
+    "id": "custom",
+    "nombre": "CUSTOM",
+    "descripcion": "Estilo clásico, alma moderna",
+    "icono": "🌟",
+    "color": "#795548",
+    "imagen": "assets/icons/cat-custom.svg"
+  },
+  {
+    "id": "cub",
+    "nombre": "CUB",
+    "descripcion": "Confiabilidad y economía",
+    "icono": "⚡",
+    "color": "#607D8B",
+    "imagen": "assets/icons/cat-cub.svg"
+  }
+]
