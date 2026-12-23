@@ -31,7 +31,7 @@ export function Turnero({ sitio }: { sitio: Sitio }) {
   const [hora, setHora] = useState<string | null>(null);
   const [libres, setLibres] = useState<Hora[] | 'cargando' | 'error'>('cargando');
   const [vuelta, setVuelta] = useState(0);
-  const [estado, setEstado] = useState<'' | 'enviando' | 'ok' | 'ocupado' | 'error' | 'whatsapp'>('');
+  const [estado, setEstado] = useState<'' | 'enviando' | 'ok' | 'ocupado' | 'limite' | 'error' | 'whatsapp'>('');
   const [linkWa, setLinkWa] = useState('');
 
   useEffect(() => {
@@ -71,7 +71,7 @@ export function Turnero({ sitio }: { sitio: Sitio }) {
       const respuesta = await r.json();
       if (respuesta.ok) setEstado('ok');
       else if (respuesta.motivo === 'ocupado') { setEstado('ocupado'); setVuelta(v => v + 1); }
-      else setEstado('error');
+      else setEstado(respuesta.motivo === 'limite' ? 'limite' : 'error');
     } catch {
       setEstado('error');
     }
@@ -129,6 +129,7 @@ export function Turnero({ sitio }: { sitio: Sitio }) {
           <Campo label="Comentario (opcional)"><input name="comentario" maxLength={300} /></Campo>
           {/* Trampa para bots: las personas no lo ven. */}
           <input name="web" className="turnero__trampa" tabIndex={-1} autoComplete="off" aria-hidden="true" />
+          {estado === 'limite' && <p className="aviso" role="alert">Ya se pidieron varios turnos seguidos. Escribinos por WhatsApp y lo coordinamos.</p>}
           {estado === 'error' && <p className="aviso" role="alert">No se pudo reservar. Probá de nuevo o pedilo por WhatsApp.</p>}
           {estado === 'whatsapp' && <p className="admin-ok" role="status">Mandá el mensaje en WhatsApp y te confirmamos. <a href={linkWa} target="_blank" rel="noopener noreferrer">Abrir WhatsApp</a></p>}
           <button type="submit" className="boton boton--rojo" disabled={estado === 'enviando'}>
