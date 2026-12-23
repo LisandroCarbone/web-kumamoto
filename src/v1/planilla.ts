@@ -1,7 +1,22 @@
-/** Lo numérico (precios, cuotas, plan de ahorro, combos) sale de la planilla de Fede.
+/** Lo del día a día sale de la planilla de Fede: precios, cuotas, plan de ahorro, combos,
+ *  y también qué se ve, qué no tiene stock, las etiquetas, las fotos y las altas.
  *  Con `planillaId` en sitio.json lee la hoja de Google; si no, los CSV de ejemplo de /data/planilla. */
 
-export interface Precio { contado: number | null; patentada: number | null }
+/** Una fila de la hoja Precios. Los campos sin dato quedan en `undefined` y manda lo guardado en la web. */
+export interface Precio {
+  nombre: string;
+  contado: number | null;
+  patentada: number | null;
+  ocultar?: boolean;
+  sinStock?: boolean;
+  planHonda?: boolean;
+  tasaCero?: boolean;
+  categoria?: string;
+  cilindrada?: number;
+  fotos: string[];
+  descripcion?: string;
+}
+export interface FilaCombo { nombre: string; precio: number | null; items: string[]; ocultar?: boolean; fotos: string[] }
 export interface PlanValores { meses: number; cuota1: number | null; cuotas2a4: number | null; cuotaResto: number | null; valorMovil: number | null; vigencia: string }
 export interface Planilla {
   /** true = datos de la planilla real de Google (no los de ejemplo) */
@@ -9,7 +24,7 @@ export interface Planilla {
   precios: Map<string, Precio>;
   cuotas: { cuotas: number; cuotaPorMillon: number }[];
   planes: Map<string, PlanValores>;
-  combos: Map<string, number>;
+  combos: Map<string, FilaCombo>;
 }
 
 /** "XR 150 L", "xr150l" y "XR150L" son la misma moto. */
@@ -23,6 +38,22 @@ export function numero(texto: string | undefined): number | null {
   else t = t.replace(',', '.');
   const n = Number(t);
   return Number.isFinite(n) && n > 0 ? n : null;
+}
+
+/** Casilla de la planilla (TRUE/FALSE) o un "sí"/"no" escrito a mano. */
+export function siNo(texto: string | undefined): boolean | undefined {
+  const t = clave(texto ?? '');
+  if (['true', 'verdadero', 'si', 'x'].includes(t)) return true;
+  if (['false', 'falso', 'no'].includes(t)) return false;
+  return undefined;
+}
+
+/** Acepta links de Google Drive ("cualquiera con el enlace") o de una imagen. Varios, separados por espacio o coma. */
+export function fotos(texto: string | undefined): string[] {
+  return (texto ?? '').split(/[\s,;]+/).filter(l => l.startsWith('https://')).map(l => {
+    const id = /(?:drive|docs)\.google\.com\/(?:file\/d\/|open\?id=|uc\?(?:[^ ]*&)?id=)([\w-]{20,})/.exec(l)?.[1];
+    return id ? `https://drive.google.com/thumbnail?id=${id}&sz=w1600` : l;
+  });
 }
 
 function filasCsv(csv: string): string[][] {
@@ -71,7 +102,12 @@ export async function cargarPlanilla(planillaId: string | null | undefined): Pro
 
   return {
     remota: Boolean(planillaId),
-    precios: new Map(precios.filter(f => f.modelo).map(f => [clave(f.modelo), { contado: numero(f.preciocontado), patentada: numero(f.preciopatentada) }])),
+    precios: new Map(precios.filter(f => f.modelo).map(f => [clave(f.modelo), {
+      nombre: f.modelo, contado: numero(f.preciocontado), patentada: numero(f.preciopatentada),
+      ocultar: siNo(f.ocultar), sinStock: siNo(f.sinstock), planHonda: siNo(f.planhonda), tasaCero: siNo(f.tasa0),
+      categoria: f.categoria || undefined, cilindrada: numero(f.cilindrada) ?? undefined,
+      fotos: fotos(f.fotolink), descripcion: f.descripcion || undefined,
+    }])),
     cuotas: cuotas.flatMap(f => {
       const n = numero(f.cuotas), v = numero(f.cuotapor1000000);
       return n && v ? [{ cuotas: n, cuotaPorMillon: v }] : [];
@@ -80,9 +116,9 @@ export async function cargarPlanilla(planillaId: string | null | undefined): Pro
       meses: numero(f.cuotas) ?? 0, cuota1: numero(f.cuota1), cuotas2a4: numero(f.cuotas2a4),
       cuotaResto: numero(f.cuotadesdela5), valorMovil: numero(f.valormovil), vigencia: f.vigentedesde ?? '',
     }])),
-    combos: new Map(combos.flatMap(f => {
-      const p = numero(f.precio);
-      return f.combo && p ? [[clave(f.combo), p] as [string, number]] : [];
-    })),
+    combos: new Map(combos.filter(f => f.combo).map(f => [clave(f.combo), {
+      nombre: f.combo, precio: numero(f.precio), ocultar: siNo(f.ocultar), fotos: fotos(f.fotolink),
+      items: (f.queincluye ?? '').split(/[\n;,]+/).map(i => i.trim()).filter(Boolean),
+    }])),
   };
 }

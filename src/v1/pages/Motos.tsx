@@ -42,7 +42,7 @@ export default function Motos({ sitio }: { sitio: Sitio }) {
                 )}
               </div>
               <div className="acciones">
-                <BotonWa sitio={sitio} area="comercial" mensaje={`Hola, me interesa la ${m.nombre}.`} className="boton--crece">Quiero esta moto</BotonWa>
+                <BotonWa sitio={sitio} area="comercial" mensaje={m.stock === false ? `Hola, ¿cuándo vuelve a entrar la ${m.nombre}?` : `Hola, me interesa la ${m.nombre}.`} className="boton--crece">{m.stock === false ? 'Consultar ingreso' : 'Quiero esta moto'}</BotonWa>
                 <Link className="boton boton--borde" to={`/motos/${m.id}`}>Ficha</Link>
               </div>
             </div>

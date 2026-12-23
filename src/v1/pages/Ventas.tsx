@@ -62,6 +62,7 @@ export function PlanAhorro({ sitio }: { sitio: Sitio }) {
               </div>
               <Link to={`/motos/${moto.id}`} className="plan-card__foto" tabIndex={-1} aria-hidden="true"><Foto moto={moto} sitio={sitio} /></Link>
               <div className="plan-card__cuerpo">
+                {moto.stock === false && <p className="etiquetas"><span className="etiqueta etiqueta--sinstock">Sin stock</span></p>}
                 <p className="plan-card__plan"><b>Plan 100%</b>{v?.meses ? ` · ${v.meses} cuotas` : ''}</p>
                 <p className="plan-card__rotulo">Cuota desde</p>
                 <p className="plan-card__precio">{valor(v?.cuotaResto)}</p>

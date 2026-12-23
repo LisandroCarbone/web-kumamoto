@@ -22,9 +22,10 @@ export const tieneFoto = (moto: Moto, sitio: Sitio) =>
   Boolean(moto.imagen) && (sitio.fotosReales || esSubida(moto.imagen));
 
 export function Etiquetas({ moto }: { moto: Moto }) {
-  if (!moto.planHonda && !moto.tasaCero) return null;
+  if (!moto.planHonda && !moto.tasaCero && moto.stock !== false) return null;
   return (
     <span className="etiquetas">
+      {moto.stock === false && <span className="etiqueta etiqueta--sinstock">Sin stock</span>}
       {moto.planHonda && <span className="etiqueta etiqueta--plan">Plan Honda</span>}
       {moto.tasaCero && <span className="etiqueta etiqueta--tasa">Tasa 0</span>}
     </span>
@@ -32,8 +33,10 @@ export function Etiquetas({ moto }: { moto: Moto }) {
 }
 
 export function Foto({ moto, sitio, className = '' }: { moto?: Moto; sitio: Sitio; className?: string }) {
-  if (moto && tieneFoto(moto, sitio)) {
-    return <img className={`foto ${className}`} src={asset(moto.imagen)} alt={moto.nombre} loading="lazy" />;
+  // Un link de Drive sin compartir no carga: mejor "Foto pendiente" que una imagen rota.
+  const [rota, setRota] = useState('');
+  if (moto && tieneFoto(moto, sitio) && rota !== moto.imagen) {
+    return <img className={`foto ${className}`} src={asset(moto.imagen)} alt={moto.nombre} loading="lazy" onError={() => setRota(moto.imagen)} />;
   }
   return <div className={`foto foto--pendiente ${className}`}>Foto pendiente</div>;
 }

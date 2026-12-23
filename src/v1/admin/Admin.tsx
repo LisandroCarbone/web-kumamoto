@@ -122,14 +122,15 @@ function FormMoto({ inicial, cerrar }: { inicial: Moto; cerrar: () => void }) {
         </Campo>
         <Campo label="Cilindrada (cc)"><input type="number" min="0" value={m.cilindrada ?? ''} onChange={e => poner('cilindrada', Number(e.target.value) || undefined)} /></Campo>
       </div>
+      {precio && <p className="nota">Plan Honda, Tasa 0, sin stock y ocultar se marcan en la planilla (hoja Precios).</p>}
       <fieldset className="admin-tags">
         <legend>Etiquetas</legend>
-        {casilla('planHonda', 'Plan Honda')}
-        {casilla('tasaCero', 'Tasa 0')}
+        {precio?.planHonda === undefined && casilla('planHonda', 'Plan Honda')}
+        {precio?.tasaCero === undefined && casilla('tasaCero', 'Tasa 0')}
         {casilla('nuevo', 'Nueva')}
         {casilla('destacado', 'Destacada')}
-        {casilla('stock', 'Hay stock')}
-        {casilla('publicada', 'Se ve en la web')}
+        {precio?.sinStock === undefined && casilla('stock', 'Hay stock')}
+        {precio?.ocultar === undefined && casilla('publicada', 'Se ve en la web')}
       </fieldset>
       <Fotos fotos={fotos} nombre={m.nombre} onChange={setFotos} hacer={hacer} />
       <Campo label="Frase corta"><input value={m.slogan} onChange={e => poner('slogan', e.target.value)} /></Campo>
@@ -154,7 +155,7 @@ function FormMoto({ inicial, cerrar }: { inicial: Moto; cerrar: () => void }) {
 }
 
 function Motos() {
-  const { crudas, recargar } = useData();
+  const { crudas, motos, planilla, recargar } = useData();
   const { hacer, ocupado, cartel } = useGuardado();
   const [editando, setEditando] = useState<Moto | null>(null);
   const [buscar, setBuscar] = useState('');
@@ -164,17 +165,24 @@ function Motos() {
     hacer(async () => { await guardar('motos', crudas.map(m => (m.id === id ? { ...m, [k]: !m[k] } : m))); await recargar(); });
   const lista = crudas.filter(m => clave(m.nombre).includes(clave(buscar)));
 
+  /** Botón para marcar la etiqueta; si la maneja la planilla queda fijo y muestra lo que dice la hoja. */
+  const chip = (m: Moto, k: 'planHonda' | 'tasaCero', texto: string) => {
+    const hoja = planilla?.precios.get(clave(m.nombre))?.[k];
+    return <button type="button" className="chip" disabled={ocupado || hoja !== undefined} title={hoja === undefined ? undefined : 'Se cambia en la planilla'}
+      aria-pressed={hoja ?? Boolean(m[k])} onClick={() => alternar(m.id, k)}>{texto}</button>;
+  };
+
   return (
     <section className="bloque">
       <button type="button" className="boton boton--rojo" onClick={() => setEditando(MOTO_NUEVA)}>+ Nueva moto</button>
       <Campo label="Buscar"><input value={buscar} onChange={e => setBuscar(e.target.value)} placeholder="Wave" /></Campo>
-      <p className="nota">Plan Honda hoy: {crudas.filter(m => m.planHonda && m.publicada !== false).length}. Tasa 0 hoy: {crudas.filter(m => m.tasaCero && m.publicada !== false).length}.</p>
+      <p className="nota">Plan Honda hoy: {motos.filter(m => m.planHonda).length}. Tasa 0 hoy: {motos.filter(m => m.tasaCero).length}.</p>
       {cartel}
       <ul className="filas admin-lista">{lista.map(m => (
         <li key={m.id}>
-          <div><strong>{m.nombre}</strong>{m.publicada === false && <span>Oculta</span>}</div>
-          <button type="button" className="chip" disabled={ocupado} aria-pressed={Boolean(m.planHonda)} onClick={() => alternar(m.id, 'planHonda')}>Plan Honda</button>
-          <button type="button" className="chip" disabled={ocupado} aria-pressed={Boolean(m.tasaCero)} onClick={() => alternar(m.id, 'tasaCero')}>Tasa 0</button>
+          <div><strong>{m.nombre}</strong>{!motos.some(x => x.id === m.id) && <span>Oculta</span>}</div>
+          {chip(m, 'planHonda', 'Plan Honda')}
+          {chip(m, 'tasaCero', 'Tasa 0')}
           <button type="button" className="boton boton--borde boton--chico" onClick={() => setEditando(m)}>Editar</button>
         </li>
       ))}</ul>
@@ -187,7 +195,7 @@ function FormCombo({ inicial, cerrar }: { inicial: Combo; cerrar: () => void }) 
   const { hacer, ocupado, cartel } = useGuardado();
   const [c, setC] = useState(inicial);
   const [items, setItems] = useState(inicial.items.join('\n'));
-  const precio = planilla?.combos.get(clave(c.nombre));
+  const precio = planilla?.combos.get(clave(c.nombre))?.precio;
 
   async function enviar(e: FormEvent) {
     e.preventDefault();

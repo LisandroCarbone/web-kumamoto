@@ -52,7 +52,7 @@ export default function Moto({ sitio }: { sitio: Sitio }) {
             <Cotizador moto={moto} sitio={sitio} />
           </section>
           <CreditoDni sitio={sitio} moto={moto} />
-          <BotonWa sitio={sitio} area="comercial" mensaje={`Hola, quiero consultar por la ${moto.nombre}.`}>Consultar esta moto por WhatsApp</BotonWa>
+          <BotonWa sitio={sitio} area="comercial" mensaje={moto.stock === false ? `Hola, ¿cuándo vuelve a entrar la ${moto.nombre}?` : `Hola, quiero consultar por la ${moto.nombre}.`}>{moto.stock === false ? 'Consultar ingreso por WhatsApp' : 'Consultar esta moto por WhatsApp'}</BotonWa>
         </div>
 
         {Object.values(moto.specs).some(Boolean) && <section className="bloque detalle__ficha">

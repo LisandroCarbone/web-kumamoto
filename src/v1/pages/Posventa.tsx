@@ -32,7 +32,7 @@ export function Taller({ sitio }: { sitio: Sitio }) {
 }
 
 export function Repuestos({ sitio }: { sitio: Sitio }) {
-  const { motos, combos, planilla } = useData();
+  const { motos, combosWeb, planilla } = useData();
   const { mercadoLibreUrl } = sitio.repuestos;
   return (
     <Pantalla titulo="Repuestos originales">
@@ -48,8 +48,8 @@ export function Repuestos({ sitio }: { sitio: Sitio }) {
       <div className="dos">
         <section className="bloque">
           <h2>Combos</h2>
-          <ul className="combos">{combos.filter(c => c.publicado).map(c => {
-            const precio = planilla?.combos.get(clave(c.nombre));
+          <ul className="combos">{combosWeb.filter(c => c.publicado).map(c => {
+            const precio = planilla?.combos.get(clave(c.nombre))?.precio;
             return (
               <li key={c.id}>
                 {c.foto && <img src={asset(c.foto)} alt={c.nombre} loading="lazy" />}

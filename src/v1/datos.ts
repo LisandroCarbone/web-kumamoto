@@ -50,7 +50,7 @@ export const waLink = (numero: string, mensaje: string) =>
   `https://wa.me/${numero}?text=${encodeURIComponent(mensaje)}`;
 
 /** Ruta absoluta: los JSON traen "assets/..." sin barra y en /motos/:id se rompe. */
-export const asset = (ruta: string) => (ruta.startsWith('/') || ruta.startsWith('data:') ? ruta : `/${ruta}`);
+export const asset = (ruta: string) => (/^(\/|data:|https:)/.test(ruta) ? ruta : `/${ruta}`);
 
 /** Foto cargada desde el admin (guardada en la web, o en el navegador en modo prueba). */
-export const esSubida = (ruta: string | undefined) => Boolean(ruta?.startsWith('assets/fotos/') || ruta?.startsWith('data:image/'));
+export const esSubida = (ruta: string | undefined) => Boolean(ruta?.startsWith('assets/fotos/') || ruta?.startsWith('data:image/') || ruta?.startsWith('https://'));
