@@ -1,0 +1,140 @@
+{
+  "_nota": "Contenido editable de la web nueva. Todo lo marcado como ejemplo o null está pendiente de que Fede lo confirme.",
+  "preciosConfirmados": false,
+  "fotosReales": false,
+  "titulo": "Tu Honda en Sarandí",
+  "razonSocial": null,
+  "cuit": null,
+  "whatsapp": {
+    "comercial": "5491121727734",
+    "repuestos": "5491121727734",
+    "servicio": "5491121727734"
+  },
+  "horarios": [
+    {
+      "dia": "Lunes a viernes",
+      "horas": "9 a 18 h"
+    },
+    {
+      "dia": "Sábados",
+      "horas": "9 a 13 h"
+    },
+    {
+      "dia": "Domingos",
+      "horas": "Cerrado"
+    }
+  ],
+  "financiacion": {
+    "tarjeta": [
+      {
+        "cuotas": 3,
+        "cuotaPorMillon": 373333
+      },
+      {
+        "cuotas": 6,
+        "cuotaPorMillon": 208333
+      },
+      {
+        "cuotas": 12,
+        "cuotaPorMillon": 129167
+      },
+      {
+        "cuotas": 18,
+        "cuotaPorMillon": 105556
+      }
+    ],
+    "dni": [
+      {
+        "cuotas": 6,
+        "desde": 1.5,
+        "hasta": 1.8
+      },
+      {
+        "cuotas": 12,
+        "desde": 2.0,
+        "hasta": 2.6
+      },
+      {
+        "cuotas": 18,
+        "desde": 2.5,
+        "hasta": 3.4
+      },
+      {
+        "cuotas": 24,
+        "desde": 3.0,
+        "hasta": 4.2
+      }
+    ],
+    "promos": [],
+    "quotifyUrl": null
+  },
+  "planAhorro": {
+    "planes": [],
+    "preguntas": [],
+    "urlHonda": "https://hondaplan.com.ar/home",
+    "vigencia": null
+  },
+  "taller": {
+    "turneroUrl": "http://18.214.105.236/servicios/service",
+    "services": [
+      {
+        "km": "1.000 km",
+        "tareas": "Primer service: cambio de aceite, ajuste de cadena y revisión general",
+        "precio": null
+      },
+      {
+        "km": "4.000 km",
+        "tareas": "Aceite y filtro, limpieza de filtro de aire, frenos",
+        "precio": null
+      },
+      {
+        "km": "8.000 km",
+        "tareas": "Aceite, bujía, regulación de válvulas y frenos",
+        "precio": null
+      },
+      {
+        "km": "12.000 km",
+        "tareas": "Service completo según manual",
+        "precio": null
+      }
+    ],
+    "turnos": {
+      "disponibilidadUrl": null,
+      "reservaUrl": null,
+      "horarios": ["09:30", "10:00", "10:30"]
+    },
+    "recepcion": "Recepción de motos de 9:30 a 10:30. Turnos de lunes a sábado."
+  },
+  "repuestos": {
+    "mercadoLibreUrl": null,
+    "promos": [
+      {
+        "nombre": "Kit service",
+        "detalle": "Aceite, filtro de aceite y filtro de aire",
+        "precio": null
+      },
+      {
+        "nombre": "Kit de transmisión",
+        "detalle": "Cadena, corona y piñón",
+        "precio": null
+      },
+      {
+        "nombre": "Kit de frenos",
+        "detalle": "Pastillas delanteras y líquido de frenos",
+        "precio": null
+      }
+    ]
+  },
+  "usados": {
+    "enVenta": []
+  },
+  "testRide": {
+    "requisitos": [
+      "Registro de conducir vigente",
+      "DNI",
+      "Casco (si no tenés, consultanos)"
+    ]
+  },
+  "videos": [],
+  "planillaId": "1BM6i7HBrMwfVFd3oIqQx_4i45OJAoiTk8uJ9ZuSNPW4"
+}

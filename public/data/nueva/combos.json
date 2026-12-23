@@ -1,0 +1,31 @@
+[
+  {
+    "id": "kit-service",
+    "nombre": "Kit service",
+    "items": [
+      "Aceite",
+      "Filtro de aceite",
+      "Filtro de aire"
+    ],
+    "publicado": true
+  },
+  {
+    "id": "kit-de-transmision",
+    "nombre": "Kit de transmisión",
+    "items": [
+      "Cadena",
+      "Corona",
+      "Piñón"
+    ],
+    "publicado": true
+  },
+  {
+    "id": "kit-de-frenos",
+    "nombre": "Kit de frenos",
+    "items": [
+      "Pastillas delanteras",
+      "Líquido de frenos"
+    ],
+    "publicado": true
+  }
+]

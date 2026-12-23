@@ -17,6 +17,12 @@ export interface Moto {
   nombre: string;
   categoria: string;
   precio: number;
+  precioPatentada?: number;
+  cilindrada?: number;
+  planHonda?: boolean;
+  tasaCero?: boolean;
+  /** false = no se muestra en la web */
+  publicada?: boolean;
   imagen: string;
   imagenes?: string[];
   slogan: string;
@@ -114,4 +120,12 @@ export interface DataState {
   config: Config | null;
   loading: boolean;
   error: string | null;
+}
+
+export interface Combo {
+  id: string;
+  nombre: string;
+  items: string[];
+  foto?: string;
+  publicado: boolean;
 }

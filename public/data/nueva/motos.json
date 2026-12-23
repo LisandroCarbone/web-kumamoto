@@ -1,0 +1,595 @@
+[
+  {
+    "id": "cb300f-twister",
+    "nombre": "CB300F TWISTER",
+    "categoria": "sport",
+    "precio": 6900000,
+    "imagen": "assets/motos/cb300f-twister.jpg",
+    "imagenes": [
+      "assets/motos/cb300f-twister.jpg",
+      "assets/motos/cb300f-twister-2.jpg",
+      "assets/motos/cb300f-twister-3.jpg"
+    ],
+    "slogan": "Atrapamiradas",
+    "descripcion": "La CB300F Twister combina un diseño aerodinámico moderno con un motor monocilíndrico de 300cc que entrega una experiencia de conducción emocionante. Perfecta para el piloto que busca deportividad en la ciudad y la ruta.",
+    "specs": {
+      "motor": "300cc, monocilíndrico, DOHC, 4 válvulas",
+      "potencia": "26.5 CV @ 8.500 rpm",
+      "torque": "27.4 Nm @ 7.000 rpm",
+      "peso": "162 kg",
+      "tanque": "14 L",
+      "asiento": "790 mm",
+      "frenos": "Disco doble delantero / Disco trasero",
+      "neumaticos": "110/70-17 / 140/70-17",
+      "transmision": "6 velocidades"
+    },
+    "colores": [
+      "Rojo Honda",
+      "Negro Mate",
+      "Blanco Perlado"
+    ],
+    "stock": true,
+    "destacado": true,
+    "nuevo": false,
+    "consumo": "3.8 L/100km",
+    "garantia": "3 años"
+  },
+  {
+    "id": "cb500-hornet",
+    "nombre": "CB500 HORNET",
+    "categoria": "sport",
+    "precio": 11200000,
+    "imagen": "assets/motos/cb500-hornet.jpg",
+    "imagenes": [
+      "assets/motos/cb500-hornet.jpg",
+      "assets/motos/cb500-hornet-2.jpg"
+    ],
+    "slogan": "El aguijón de la ciudad",
+    "descripcion": "La CB500 Hornet es una naked deportiva que equilibra potencia real con manejabilidad cotidiana. Su motor bicilíndrico en paralelo de 471cc ofrece un par motor lineal y emocionante en todo el rango de RPM.",
+    "specs": {
+      "motor": "471cc, bicilíndrico en paralelo, DOHC",
+      "potencia": "47 CV @ 8.600 rpm",
+      "torque": "43.2 Nm @ 6.500 rpm",
+      "peso": "190 kg",
+      "tanque": "16.1 L",
+      "asiento": "785 mm",
+      "frenos": "Disco doble delantero / Disco trasero",
+      "neumaticos": "120/70-17 / 160/60-17",
+      "transmision": "6 velocidades"
+    },
+    "colores": [
+      "Gris Gunmetal",
+      "Rojo Honda",
+      "Negro"
+    ],
+    "stock": true,
+    "destacado": true,
+    "nuevo": false,
+    "consumo": "4.5 L/100km",
+    "garantia": "3 años"
+  },
+  {
+    "id": "cb750-hornet",
+    "nombre": "CB750 HORNET",
+    "categoria": "sport",
+    "precio": 18500000,
+    "imagen": "assets/motos/cb750-hornet.jpg",
+    "imagenes": [
+      "assets/motos/cb750-hornet.jpg",
+      "assets/motos/cb750-hornet-2.jpg"
+    ],
+    "slogan": "Potencia que despierta los sentidos",
+    "descripcion": "La CB750 Hornet redefine la naked de media cilindrada. Con el revolucionario motor de 755cc bicilíndrico de nueva generación y tecnología de vanguardia, es una moto que emociona en cada conducción.",
+    "specs": {
+      "motor": "755cc, bicilíndrico en paralelo, DOHC",
+      "potencia": "92.5 CV @ 9.500 rpm",
+      "torque": "75 Nm @ 7.250 rpm",
+      "peso": "190 kg",
+      "tanque": "15.2 L",
+      "asiento": "795 mm",
+      "frenos": "Disco doble delantero / Disco trasero con ABS",
+      "neumaticos": "120/70-17 / 180/55-17",
+      "transmision": "6 velocidades"
+    },
+    "colores": [
+      "Azul Winning Red",
+      "Negro Mate",
+      "Gris Mat"
+    ],
+    "stock": true,
+    "destacado": true,
+    "nuevo": true,
+    "consumo": "5.1 L/100km",
+    "garantia": "3 años"
+  },
+  {
+    "id": "cb125f-twister",
+    "nombre": "CB125F TWISTER",
+    "categoria": "sport",
+    "precio": 3200000,
+    "imagen": "assets/motos/cb125f-twister.jpg",
+    "imagenes": [
+      "assets/motos/cb125f-twister.jpg"
+    ],
+    "slogan": "Tu primer gran aventura",
+    "descripcion": "La CB125F Twister es la entrada perfecta al mundo Honda Sport. Ágil, eficiente y con un diseño moderno que no pasa desapercibido.",
+    "specs": {
+      "motor": "124cc, monocilíndrico, SOHC",
+      "potencia": "11.4 CV @ 8.500 rpm",
+      "torque": "11 Nm @ 6.000 rpm",
+      "peso": "127 kg",
+      "tanque": "10.5 L",
+      "asiento": "785 mm",
+      "frenos": "Disco delantero / Tambor trasero",
+      "neumaticos": "100/80-17 / 130/70-17",
+      "transmision": "5 velocidades"
+    },
+    "colores": [
+      "Rojo Honda",
+      "Negro",
+      "Azul"
+    ],
+    "stock": true,
+    "destacado": false,
+    "nuevo": false,
+    "consumo": "2.5 L/100km",
+    "garantia": "3 años",
+    "tasaCero": true
+  },
+  {
+    "id": "cb190r",
+    "nombre": "CB190R 2.0",
+    "categoria": "sport",
+    "precio": 4800000,
+    "imagen": "assets/motos/cb190r.jpg",
+    "imagenes": [
+      "assets/motos/cb190r.jpg"
+    ],
+    "slogan": "Más performance. Más estilo.",
+    "descripcion": "La CB190R 2.0 trae nuevas tecnologías y un diseño renovado para llevarte más lejos con mayor confianza y estilo.",
+    "specs": {
+      "motor": "184cc, monocilíndrico, DOHC",
+      "potencia": "16.1 CV @ 8.500 rpm",
+      "torque": "16.6 Nm @ 6.500 rpm",
+      "peso": "143 kg",
+      "tanque": "12 L",
+      "asiento": "800 mm",
+      "frenos": "Disco doble delantero / Disco trasero",
+      "neumaticos": "100/80-17 / 130/70-17",
+      "transmision": "5 velocidades"
+    },
+    "colores": [
+      "Rojo Racing",
+      "Negro Mate",
+      "Gris Plata"
+    ],
+    "stock": true,
+    "destacado": false,
+    "nuevo": false,
+    "consumo": "3.1 L/100km",
+    "garantia": "3 años",
+    "tasaCero": true
+  },
+  {
+    "id": "xr150l",
+    "nombre": "XR150L",
+    "categoria": "on-off",
+    "precio": 3900000,
+    "imagen": "assets/motos/xr150l.jpg",
+    "imagenes": [
+      "assets/motos/xr150l.jpg"
+    ],
+    "slogan": "Todo terreno, todo camino",
+    "descripcion": "La XR150L está diseñada para conquistar cualquier terreno. Con su motor confiable y suspensión de largo recorrido, es la compañera ideal para la ruta y el campo.",
+    "specs": {
+      "motor": "149cc, monocilíndrico, SOHC",
+      "potencia": "13.3 CV @ 8.000 rpm",
+      "torque": "13.5 Nm @ 5.500 rpm",
+      "peso": "121 kg",
+      "tanque": "7.8 L",
+      "asiento": "840 mm",
+      "frenos": "Disco delantero / Tambor trasero",
+      "neumaticos": "70/100-19 / 90/100-17",
+      "transmision": "5 velocidades"
+    },
+    "colores": [
+      "Rojo Honda",
+      "Negro",
+      "Blanco"
+    ],
+    "stock": true,
+    "destacado": false,
+    "nuevo": false,
+    "consumo": "2.8 L/100km",
+    "garantia": "3 años",
+    "planHonda": true,
+    "cilindrada": 150
+  },
+  {
+    "id": "xr190l",
+    "nombre": "XR190L",
+    "categoria": "on-off",
+    "precio": 5100000,
+    "imagen": "assets/motos/xr190l.jpg",
+    "imagenes": [
+      "assets/motos/xr190l.jpg"
+    ],
+    "slogan": "El espíritu aventurero",
+    "descripcion": "Con mayor cilindrada y performance, la XR190L lleva la experiencia trail a otro nivel. Ideal para quienes buscan más potencia en terrenos exigentes.",
+    "specs": {
+      "motor": "184cc, monocilíndrico, DOHC",
+      "potencia": "16.1 CV @ 8.500 rpm",
+      "torque": "16.6 Nm @ 6.500 rpm",
+      "peso": "130 kg",
+      "tanque": "8.1 L",
+      "asiento": "860 mm",
+      "frenos": "Disco delantero / Disco trasero",
+      "neumaticos": "80/100-21 / 100/100-18",
+      "transmision": "5 velocidades"
+    },
+    "colores": [
+      "Rojo Honda",
+      "Negro"
+    ],
+    "stock": true,
+    "destacado": false,
+    "nuevo": false,
+    "consumo": "3.1 L/100km",
+    "garantia": "3 años"
+  },
+  {
+    "id": "xr300l-tornado",
+    "nombre": "XR300L TORNADO",
+    "categoria": "on-off",
+    "precio": 8400000,
+    "imagen": "assets/motos/xr300l-tornado.jpg",
+    "imagenes": [
+      "assets/motos/xr300l-tornado.jpg",
+      "assets/motos/xr300l-tornado-2.jpg"
+    ],
+    "slogan": "Nace una nueva leyenda",
+    "descripcion": "La legendaria Tornado vuelve renovada con más tecnología, más rendimiento y el mismo ADN aventurero que la hizo famosa. Una moto que nunca pasa de moda.",
+    "specs": {
+      "motor": "300cc, monocilíndrico, DOHC",
+      "potencia": "26.5 CV @ 8.500 rpm",
+      "torque": "27.4 Nm @ 7.000 rpm",
+      "peso": "140 kg",
+      "tanque": "9.7 L",
+      "asiento": "875 mm",
+      "frenos": "Disco delantero / Disco trasero",
+      "neumaticos": "90/90-21 / 120/80-18",
+      "transmision": "6 velocidades"
+    },
+    "colores": [
+      "Rojo Honda",
+      "Negro Mate",
+      "Blanco Perla"
+    ],
+    "stock": true,
+    "destacado": true,
+    "nuevo": true,
+    "consumo": "3.9 L/100km",
+    "garantia": "3 años"
+  },
+  {
+    "id": "nx190",
+    "nombre": "NX190",
+    "categoria": "adventure",
+    "precio": 5800000,
+    "imagen": "assets/motos/nx190.jpg",
+    "imagenes": [
+      "assets/motos/nx190.jpg"
+    ],
+    "slogan": "Aventura accesible",
+    "descripcion": "La NX190 trae el espíritu adventure a una plataforma accesible. Con un diseño moderno y capacidades todo terreno, es perfecta para comenzar a explorar.",
+    "specs": {
+      "motor": "184cc, monocilíndrico, DOHC",
+      "potencia": "16.1 CV @ 8.500 rpm",
+      "torque": "16.6 Nm @ 6.500 rpm",
+      "peso": "148 kg",
+      "tanque": "12 L",
+      "asiento": "830 mm",
+      "frenos": "Disco delantero / Disco trasero",
+      "neumaticos": "100/90-19 / 120/80-17",
+      "transmision": "5 velocidades"
+    },
+    "colores": [
+      "Azul Adventure",
+      "Gris Plata",
+      "Blanco"
+    ],
+    "stock": true,
+    "destacado": false,
+    "nuevo": false,
+    "consumo": "3.2 L/100km",
+    "garantia": "3 años"
+  },
+  {
+    "id": "nx500",
+    "nombre": "NX500",
+    "categoria": "adventure",
+    "precio": 14200000,
+    "imagen": "assets/motos/nx500.jpg",
+    "imagenes": [
+      "assets/motos/nx500.jpg"
+    ],
+    "slogan": "Explorá sin límites",
+    "descripcion": "La NX500 es una adventure de media cilindrada que ofrece lo mejor de ambos mundos: comodidad en ruta y capacidad off-road. Con tecnología Honda de última generación.",
+    "specs": {
+      "motor": "471cc, bicilíndrico en paralelo, DOHC",
+      "potencia": "47.3 CV @ 8.500 rpm",
+      "torque": "43.5 Nm @ 6.250 rpm",
+      "peso": "193 kg",
+      "tanque": "17.7 L",
+      "asiento": "830 mm",
+      "frenos": "Disco doble delantero / Disco trasero con ABS",
+      "neumaticos": "110/80-19 / 150/70-17",
+      "transmision": "6 velocidades"
+    },
+    "colores": [
+      "Azul Mat Ballistic Grey",
+      "Rojo Honda",
+      "Negro"
+    ],
+    "stock": true,
+    "destacado": true,
+    "nuevo": false,
+    "consumo": "4.8 L/100km",
+    "garantia": "3 años"
+  },
+  {
+    "id": "xl750-transalp",
+    "nombre": "XL750 TRANSALP",
+    "categoria": "adventure",
+    "precio": 22000000,
+    "imagen": "assets/motos/xl750-transalp.jpg",
+    "imagenes": [
+      "assets/motos/xl750-transalp.jpg",
+      "assets/motos/xl750-transalp-2.jpg"
+    ],
+    "slogan": "Sin límites, sin fronteras",
+    "descripcion": "La XL750 Transalp renace con tecnología de vanguardia. Una adventure premium que conquista tanto el asfalto como el barro con la confiabilidad característica de Honda.",
+    "specs": {
+      "motor": "755cc, bicilíndrico en paralelo, DOHC",
+      "potencia": "92.5 CV @ 9.500 rpm",
+      "torque": "75 Nm @ 7.250 rpm",
+      "peso": "208 kg",
+      "tanque": "15.5 L",
+      "asiento": "850 mm",
+      "frenos": "Disco doble delantero / Disco trasero con ABS",
+      "neumaticos": "120/70-19 / 170/60-17",
+      "transmision": "6 velocidades"
+    },
+    "colores": [
+      "Azul Ballistic Grey",
+      "Negro Mate",
+      "Blanco Perla"
+    ],
+    "stock": true,
+    "destacado": true,
+    "nuevo": false,
+    "consumo": "5.2 L/100km",
+    "garantia": "3 años"
+  },
+  {
+    "id": "crf1100l-africa-twin",
+    "nombre": "CRF1100L AFRICA TWIN",
+    "categoria": "adventure",
+    "precio": 38000000,
+    "imagen": "assets/motos/africa-twin.jpg",
+    "imagenes": [
+      "assets/motos/africa-twin.jpg"
+    ],
+    "slogan": "La reina de la aventura",
+    "descripcion": "La Africa Twin es el summum de las motos adventure. Con motor de 1100cc, suspensión de alto recorrido y sistemas electrónicos avanzados, está preparada para cualquier desafío.",
+    "specs": {
+      "motor": "1084cc, bicilíndrico en paralelo, DOHC",
+      "potencia": "101.5 CV @ 7.500 rpm",
+      "torque": "105 Nm @ 6.250 rpm",
+      "peso": "226 kg",
+      "tanque": "24.2 L",
+      "asiento": "850/870 mm",
+      "frenos": "Disco doble delantero / Disco trasero con HESD ABS",
+      "neumaticos": "90/90-21 / 140/80-18",
+      "transmision": "6 velocidades (DCT opcional)"
+    },
+    "colores": [
+      "Rojo Grand Prix",
+      "Gris Nardo",
+      "Blanco Perla"
+    ],
+    "stock": false,
+    "destacado": true,
+    "nuevo": false,
+    "consumo": "5.8 L/100km",
+    "garantia": "3 años"
+  },
+  {
+    "id": "pcx-160",
+    "nombre": "PCX 160",
+    "categoria": "scooter",
+    "precio": 5200000,
+    "imagen": "assets/motos/pcx-160.jpg",
+    "imagenes": [
+      "assets/motos/pcx-160.jpg"
+    ],
+    "slogan": "La elegancia urbana",
+    "descripcion": "El PCX 160 es el scooter premium por excelencia. Combina un diseño sofisticado con tecnología Honda Smart y un motor eficiente de 160cc para dominar la ciudad.",
+    "specs": {
+      "motor": "157.9cc, monocilíndrico, DOHC, eSP+",
+      "potencia": "15.8 CV @ 8.500 rpm",
+      "torque": "15.0 Nm @ 6.500 rpm",
+      "peso": "131 kg",
+      "tanque": "8.1 L",
+      "asiento": "764 mm",
+      "frenos": "Disco delantero / Disco trasero con ABS",
+      "neumaticos": "110/90-13 / 130/70-13",
+      "transmision": "Automática CVT"
+    },
+    "colores": [
+      "Negro Lujoso",
+      "Gris Plata",
+      "Azul Perla",
+      "Blanco"
+    ],
+    "stock": true,
+    "destacado": true,
+    "nuevo": false,
+    "consumo": "2.9 L/100km",
+    "garantia": "3 años"
+  },
+  {
+    "id": "elite-125",
+    "nombre": "ELITE 125",
+    "categoria": "scooter",
+    "precio": 3600000,
+    "imagen": "assets/motos/elite-125.jpg",
+    "imagenes": [
+      "assets/motos/elite-125.jpg"
+    ],
+    "slogan": "Tu compañero urbano",
+    "descripcion": "El Elite 125 ofrece practicidad y estilo para la ciudad. Con baúl bajo el asiento y motor eficiente, es la elección perfecta para el día a día.",
+    "specs": {
+      "motor": "124.9cc, monocilíndrico, SOHC, eSP",
+      "potencia": "9.5 CV @ 7.500 rpm",
+      "torque": "11.0 Nm @ 5.500 rpm",
+      "peso": "113 kg",
+      "tanque": "5.7 L",
+      "asiento": "762 mm",
+      "frenos": "Disco delantero / Tambor trasero",
+      "neumaticos": "90/90-12 / 100/90-10",
+      "transmision": "Automática CVT"
+    },
+    "colores": [
+      "Negro",
+      "Gris Plata",
+      "Rojo"
+    ],
+    "stock": true,
+    "destacado": false,
+    "nuevo": false,
+    "consumo": "2.2 L/100km",
+    "garantia": "3 años"
+  },
+  {
+    "id": "glh-150",
+    "nombre": "GLH 150",
+    "categoria": "business",
+    "precio": 3100000,
+    "imagen": "assets/motos/glh-150.jpg",
+    "imagenes": [
+      "assets/motos/glh-150.jpg"
+    ],
+    "slogan": "Más gaucha que nunca",
+    "descripcion": "La GLH 150 es la moto utilitaria más confiable del mercado. Robusta, económica y fácil de mantener, es la elección número uno para el trabajo.",
+    "specs": {
+      "motor": "149cc, monocilíndrico, SOHC",
+      "potencia": "13.5 CV @ 8.000 rpm",
+      "torque": "13.7 Nm @ 5.500 rpm",
+      "peso": "117 kg",
+      "tanque": "13.6 L",
+      "asiento": "790 mm",
+      "frenos": "Disco delantero / Tambor trasero",
+      "neumaticos": "70/90-17 / 80/90-17",
+      "transmision": "5 velocidades"
+    },
+    "colores": [
+      "Negro",
+      "Rojo",
+      "Azul"
+    ],
+    "stock": true,
+    "destacado": false,
+    "nuevo": false,
+    "consumo": "2.6 L/100km",
+    "garantia": "3 años",
+    "planHonda": true,
+    "cilindrada": 150
+  },
+  {
+    "id": "wave-110s",
+    "nombre": "WAVE 110S",
+    "categoria": "cub",
+    "precio": 2400000,
+    "imagen": "assets/motos/wave-110s.jpg",
+    "imagenes": [
+      "assets/motos/wave-110s.jpg"
+    ],
+    "slogan": "La economía que te lleva lejos",
+    "descripcion": "La Wave 110S es sinónimo de eficiencia y confiabilidad. Su bajo consumo y fácil mantenimiento la convierten en la elección económica por excelencia.",
+    "specs": {
+      "motor": "109.2cc, monocilíndrico, SOHC",
+      "potencia": "8.5 CV @ 7.500 rpm",
+      "torque": "9.0 Nm @ 5.500 rpm",
+      "peso": "102 kg",
+      "tanque": "4.2 L",
+      "asiento": "766 mm",
+      "frenos": "Disco delantero / Tambor trasero",
+      "neumaticos": "70/90-17 / 80/90-17",
+      "transmision": "4 velocidades"
+    },
+    "colores": [
+      "Negro",
+      "Rojo",
+      "Azul",
+      "Blanco"
+    ],
+    "stock": true,
+    "destacado": false,
+    "nuevo": false,
+    "consumo": "1.8 L/100km",
+    "garantia": "3 años",
+    "planHonda": true,
+    "cilindrada": 110
+  },
+  {
+    "id": "biz-110",
+    "nombre": "BIZ 110",
+    "categoria": "scooter",
+    "cilindrada": 110,
+    "precio": 0,
+    "imagen": "",
+    "imagenes": [],
+    "slogan": "",
+    "descripcion": "",
+    "specs": {},
+    "colores": [],
+    "stock": true,
+    "destacado": false,
+    "nuevo": false,
+    "planHonda": true
+  },
+  {
+    "id": "cb350-hness",
+    "nombre": "CB350 H'NESS",
+    "categoria": "custom",
+    "precio": 9800000,
+    "imagen": "assets/motos/cb350-hness.jpg",
+    "imagenes": [
+      "assets/motos/cb350-hness.jpg"
+    ],
+    "slogan": "Estilo clásico, alma moderna",
+    "descripcion": "La CB350 H'ness es un homenaje al estilo clásico con tecnología moderna. Su diseño retro inspirado en la CB350 original de los 70s combina perfectamente con las exigencias actuales.",
+    "specs": {
+      "motor": "348.36cc, monocilíndrico, DOHC",
+      "potencia": "21 CV @ 5.500 rpm",
+      "torque": "30 Nm @ 3.000 rpm",
+      "peso": "179 kg",
+      "tanque": "15 L",
+      "asiento": "800 mm",
+      "frenos": "Disco delantero / Disco trasero con ABS",
+      "neumaticos": "100/90-19 / 130/70-18",
+      "transmision": "5 velocidades"
+    },
+    "colores": [
+      "Azul Zafiro",
+      "Negro Rojo",
+      "Gris Gunmetal"
+    ],
+    "stock": true,
+    "destacado": true,
+    "nuevo": false,
+    "consumo": "3.2 L/100km",
+    "garantia": "3 años"
+  }
+]

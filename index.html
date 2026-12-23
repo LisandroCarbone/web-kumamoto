@@ -8,6 +8,13 @@
     <title>Kumamoto Honda | Concesionaria Oficial</title>
   </head>
   <body>
+    <a id="ver-nueva" href="/nueva/">Ver nueva página web</a>
+    <style>
+      #ver-nueva { position: fixed; z-index: 2147483000; left: 50%; bottom: 20px; transform: translateX(-50%); white-space: nowrap;
+        background: #c00000; color: #fff; font: 700 1.35rem/1 system-ui, sans-serif; text-transform: uppercase; text-decoration: none;
+        padding: 1.2rem 2.2rem; border-radius: 999px; border: 3px solid #fff; box-shadow: 0 10px 30px rgba(0,0,0,.45); }
+      @media (max-width: 700px) { #ver-nueva { top: 78px; bottom: auto; font-size: 1.05rem; padding: 1.05rem 1.4rem; } }
+    </style>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
