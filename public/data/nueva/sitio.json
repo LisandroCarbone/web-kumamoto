@@ -99,8 +99,8 @@
       }
     ],
     "turnos": {
-      "disponibilidadUrl": null,
-      "reservaUrl": null,
+      "disponibilidadUrl": "https://lisandros.app.n8n.cloud/webhook/kumamoto-turnos-disponibles",
+      "reservaUrl": "https://lisandros.app.n8n.cloud/webhook/kumamoto-turnos-reservar",
       "horarios": ["09:30", "10:00", "10:30"]
     },
     "recepcion": "Recepción de motos de 9:30 a 10:30. Turnos de lunes a sábado."
